@@ -1,13 +1,13 @@
-# Hi there 👋
+# Hi there 
 
-## 🚀 About Me
+## About Me
 - C++ developer
 - Interested in simulations, graphics and systems
 - Currently building projects with SFML
 
 ---
 
-## 📊 GitHub Stats
+##  GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AKM123HKM&show_icons=true&count_private=true)
 
@@ -15,24 +15,24 @@
 
 ---
 
-## 🔥 GitHub Streak
+##  GitHub Streak
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=AKM123HKM)
 
 ---
 
-## 🏆 GitHub Profile Summary
+## GitHub Profile Summary
 
 ![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AKM123HKM&theme=github_dark)
 
 ---
 
-## 📈 Contribution Graph
+## Contribution Graph
 
 ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=AKM123HKM)
 
 ---
 
-## ⭐ Overall GitHub Stats
+## Overall GitHub Stats
 
 ![Trophies](https://github-profile-trophy.vercel.app/?username=AKM123HKM)
